@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="An AitherSpace rendered from README.md." />
+    <meta name="color-scheme" content="dark" />
+    <title>Aither Space</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./space.css" />
+    <script src="./space.js" defer></script>
+  </head>
+  <body>
+    <header class="bar">
+      <span class="mark" aria-hidden="true"></span>
+      <div class="id">
+        <strong data-space="name">Aither Space</strong>
+        <span class="tagline" data-space="tagline">Rendered from README.md</span>
+      </div>
+      <span class="pill" data-space="template">readme</span>
+    </header>
+    <main id="content" class="card" aria-live="polite">
+      <p class="loading">Loading README.md…</p>
+    </main>
+    <footer class="meta">
+      <span data-space="handle">space</span> · Powered by
+      <a href="https://aitherium.com/spaces/" target="_blank" rel="noopener noreferrer">AitherSpaces</a>
+    </footer>
+    <noscript>
+      <p class="noscript">Enable JavaScript or pre-render with <code>awspace build</code>.</p>
+    </noscript>
+  </body>
+</html>
